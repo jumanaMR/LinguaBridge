@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaBridge — Classroom Translator</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <header>
+            <div class="logo">🌐 <span>LinguaBridge</span></div>
+            <div class="status" id="status"><span class="dot"></span> Ready</div>
+            <button class="btn-icon" id="btn-clear" title="Clear">🗑️</button>
+        </header>
+
+        <div class="lang-bar">
+            <div class="lang-tag en">🇬🇧 English · Student</div>
+            <span class="arrows">⇄</span>
+            <div class="lang-tag ar">🇸🇦 العربية · المعلّم</div>
+        </div>
+
+        <main id="chat">
+            <div class="welcome" id="welcome">
+                <div class="welcome-emoji">💬</div>
+                <h1>Classroom Translator</h1>
+                <p class="ar-text">مترجم الفصل الدراسي</p>
+                <p class="hint">Type or speak — translations appear instantly</p>
+            </div>
+            <div id="messages"></div>
+        </main>
+
+        <footer>
+            <div class="input-box en-box">
+                <label>🇬🇧 English (Student)</label>
+                <div class="input-row">
+                    <textarea id="input-en" placeholder="Type in English..." rows="1"></textarea>
+                    <button class="mic-btn" id="mic-en" title="Speak English">🎤</button>
+                    <button class="send-btn" id="send-en" title="Send" disabled>➤</button>
+                </div>
+            </div>
+            <div class="input-box ar-box">
+                <label>🇸🇦 العربية (المعلّم)</label>
+                <div class="input-row">
+                    <button class="send-btn" id="send-ar" title="إرسال" disabled>➤</button>
+                    <button class="mic-btn" id="mic-ar" title="تحدث">🎤</button>
+                    <textarea id="input-ar" dir="rtl" placeholder="...اكتب بالعربية" rows="1"></textarea>
+                </div>
+            </div>
+        </footer>
+
+        <div id="toast"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
